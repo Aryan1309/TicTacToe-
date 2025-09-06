@@ -1,0 +1,41 @@
+.myBody{
+  
+  margin:10px;
+}
+
+#i00{
+  margin:5px;
+}
+#i01{
+  margin:5px;
+}
+#i02{
+  margin:5px;
+}
+#i10{
+  margin:5px;
+}
+#i11{
+  margin:5px;
+}
+#i12{
+  margin:5px;
+}
+#i20{
+  margin:5px;
+}
+#i21{
+  margin:5px;
+}
+#i22{
+  margin:5px;
+}
+
+
+
+.myBtn {
+  
+  display:block;
+  margin : 10px;
+  size : 100px;
+}
