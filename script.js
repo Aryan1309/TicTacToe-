@@ -77,5 +77,12 @@ for(let str of arrOfClassNames){
   return;
 }
 
+let ClickToRestart = document.querySelector(".myBtn");
 
-startGame(true);
+ClickToRestart.addEventListener("click", () => {
+  let bgColor = document.querySelector(".myBody");
+  bgColor.style.backgroundColor = "black";
+  startGame(true); } )
+
+  
+  

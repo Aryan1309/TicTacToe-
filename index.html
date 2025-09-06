@@ -1,41 +1,32 @@
 <!DOCTYPE html>
-<html lang="en" {IF CLASSES}class="classes"{/IF}>
-
+<html lang="en">
 <head>
-
   <meta charset="UTF-8">
+  <title>Tic Tac Toe</title>
 
-  <title>{TITLE}</title>
-
-  <link rel="stylesheet" href="{CSS RESET CHOICE}">
-
-  <style>
-
-  </style>
-
+  <!-- Reset CSS (optional, pick one e.g. normalize.css or reset.css) -->
+  <link rel="stylesheet" href="style.css">
 </head>
 
-<body class = "myBody">
-  
-  
-  
-  <div id = "i00" style ="display:inline-block"><button class = "i00" style = "display:block"> I </button></div>
-   <div id = "i01" style ="display:inline-block"><button class = "i01" style = "display:block"> I </button></div>
-   <div id = "i02" style ="display:inline-block"><button class = "i02" style = "display:block"> I </button></div>
-   <div id = "extra1" style ="display:block"></div>
-  <div id = "i10" style ="display:inline-block"><button class = "i10" style = "display:block"> I </button></div>
-  <div id = "i11" style ="display:inline-block"><button class = "i11" style = "display:block"> I </button></div>
-  <div id = "i12" style ="display:inline-block"><button class = "i12" style = "display:block"> I </button></div>
-  <div id = "extra2" style ="display:block"></div>
-  <div id = "i20" style ="display:inline-block"><button class = "i20" style = "display:block"> I </button></div>
-  <div id = "i21" style ="display:inline-block"><button class = "i21" style = "display:block"> I </button></div>
-  <div id = "i22" style ="display:inline-block"><button class = "i22" style = "display:block"> I </button></div>
-  
-  <button class = "myBtn" style = "display:block"> Click Me </button>
-  <script>
-   
-  </script>
+<body class="myBody">
+  <div id="i00"><button class="i00">I</button></div>
+  <div id="i01"><button class="i01">I</button></div>
+  <div id="i02"><button class="i02">I</button></div>
 
+  <div id="extra1" class="spacer"></div>
+
+  <div id="i10"><button class="i10">I</button></div>
+  <div id="i11"><button class="i11">I</button></div>
+  <div id="i12"><button class="i12">I</button></div>
+
+  <div id="extra2" class="spacer"></div>
+
+  <div id="i20"><button class="i20">I</button></div>
+  <div id="i21"><button class="i21">I</button></div>
+  <div id="i22"><button class="i22">I</button></div>
+
+  <button class="myBtn">Start!</button>
+
+  <script src="script.js"></script>
 </body>
-
 </html>

@@ -1,41 +1,24 @@
-.myBody{
-  
-  margin:10px;
+.myBody {
+  font-family: Arial, sans-serif;
+  text-align: center;
+  margin-top: 50px;
 }
 
-#i00{
-  margin:5px;
-}
-#i01{
-  margin:5px;
-}
-#i02{
-  margin:5px;
-}
-#i10{
-  margin:5px;
-}
-#i11{
-  margin:5px;
-}
-#i12{
-  margin:5px;
-}
-#i20{
-  margin:5px;
-}
-#i21{
-  margin:5px;
-}
-#i22{
-  margin:5px;
+#i00, #i01, #i02,
+#i10, #i11, #i12,
+#i20, #i21, #i22 {
+  display: inline-block;
+  margin: 5px;
 }
 
+button {
+  width: 60px;
+  height: 60px;
+  font-size: 20px;
+  cursor: pointer;
+}
 
-
-.myBtn {
-  
-  display:block;
-  margin : 10px;
-  size : 100px;
+.spacer {
+  display: block;
+  height: 10px;
 }
